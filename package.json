@@ -1,0 +1,30 @@
+{
+  "name": "camping",
+  "version": "1.0.0",
+  "description": "Backend of the Camping marketplace: rent and buy campers",
+  "main": "dist/server.js",
+  "private": true,
+  "scripts": {
+    "start": "ts-node src/server.ts",
+    "start:dev": "nodemon --watch src --ext ts,ejs --exec ts-node src/server.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "16.6.1",
+    "ejs": "3.1.10",
+    "express": "5.3.0",
+    "mongoose": "9.13.6"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "26.6.12",
+    "nodemon": "3.1.11",
+    "ts-node": "10.9.2",
+    "typescript": "5.9.3"
+  }
+}
